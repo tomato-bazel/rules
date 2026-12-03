@@ -51,7 +51,7 @@ jobs:
           fi
           printf 'home=%s\npath=%s\n' "$scratch/home" "$isolated_path" >> "$GITHUB_OUTPUT"
       - name: Build and test the imported TLA module with Roma
-        uses: tomato-bazel/setup-tbzl/roma@91856000e98cb97a30e9207e0be31f9c61791082 # nested-workspace candidate
+        uses: tomato-bazel/setup-tbzl/roma@d163491591418bdda7418ff06f4f76437f1d4830 # nested-workspace candidate
         env:
           HOME: ${{ steps.environment.outputs.home }}
           PATH: ${{ steps.environment.outputs.path }}
